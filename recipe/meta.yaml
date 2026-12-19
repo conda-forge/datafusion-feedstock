@@ -1,4 +1,4 @@
-{% set version = "55.0.0" %}
+{% set version = "56.0.0" %}
 
 package:
   name: datafusion
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/datafusion/datafusion-{{ version }}.tar.gz
-  sha256: 12ac1a7666cd61533f610d38173347aa42189b7a1a78c78bb166052b680ffb6d
+  sha256: 06c8ce25b8362f749cae268c5a215829017797a3602243ac7d917f157a69fbbd
 
 
 build:
